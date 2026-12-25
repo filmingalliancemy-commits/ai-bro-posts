@@ -1,8 +1,9 @@
-# Public host for post_ig.py: only what gets posted to IG is published here (slide JPEGs, news-reel.mp4).
+# Public host for post_ig.py: only what gets posted to IG is published here (slide JPEGs, news-reel.mp4, cover.jpg).
 *
 !*/
 !*/slide-*.jpg
 !*/news-reel.mp4
+!*/cover.jpg
 !.gitignore
 !README.md
 _unpublished-*/
